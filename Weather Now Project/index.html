@@ -1,153 +1,148 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-
-  
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Weather Now</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <header class="navbar">
+        <div class="nav-inner">
 
-    <header>
-        <nav class="navbar">
+            <a href="#home" class="brand">Weather Now</a>
 
-            <div class="logo">
-                Weather Now
-            </div>
+            <button id="menuToggle" class="menu-toggle">
+                Menu
+            </button>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#forecast">Forecast</a></li>
-                <li><a href="#about">About</a></li>
-            </ul>
+            <nav id="navLinks" class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#search">Search</a>
+                <a href="#cities">Cities</a>
+                <a href="#about">About</a>
+            </nav>
 
-        </nav>
+        </div>
     </header>
-
 
     <main>
 
-        <section id="home" class="weather-section">
+        <section id="home" class="hero">
+            <h1>Check the Weather in Your City</h1>
+            <p>Search weather information for popular Indian cities.</p>
+        </section>
 
-            <h1>Weather Now</h1>
+        <section id="search" class="panel">
 
-            <p class="description">
-                Get simple and useful weather information for your city.
+            <h2>Weather Search</h2>
+
+            <form id="searchForm">
+
+                <label for="cityInput">City Name</label>
+
+                <div class="search-row">
+
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Enter city name"
+                        autocomplete="off"
+                        maxlength="40"
+                    >
+
+                    <button type="submit" class="btn primary">
+                        Search
+                    </button>
+
+                </div>
+
+                <p id="message" class="message"></p>
+
+            </form>
+
+            <div id="result" class="result"></div>
+
+        </section>
+
+        <section id="cities" class="panel">
+
+            <h2>Weather Information</h2>
+
+            <p class="muted">
+                View weather information for different cities.
             </p>
 
-            <div class="search-box">
-                <input
-                    type="text"
-                    id="cityInput"
-                    placeholder="Enter city name"
-                >
+            <div class="filters">
 
-                <button id="searchButton">
-                    Search
+                <button class="filter active" data-filter="all">
+                    All
                 </button>
-            </div>
 
-            <p id="message"></p>
+                <button class="filter" data-filter="Sunny">
+                    Sunny
+                </button>
 
+                <button class="filter" data-filter="Partly Cloudy">
+                    Partly Cloudy
+                </button>
 
+                <button class="filter" data-filter="Cloudy">
+                    Cloudy
+                </button>
 
-            <div class="weather-card">
-
-                <h2 id="cityName">Delhi</h2>
-
-                <div class="temperature">
-                    <span id="temperature">32°C</span>
-                </div>
-
-                <p id="condition">Sunny</p>
-
-                <div class="weather-details">
-
-                    <div class="detail">
-                        <h3>Humidity</h3>
-                        <p id="humidity">45%</p>
-                    </div>
-
-                    <div class="detail">
-                        <h3>Wind Speed</h3>
-                        <p id="windSpeed">12 km/h</p>
-                    </div>
-
-                    <div class="detail">
-                        <h3>Feels Like</h3>
-                        <p id="feelsLike">34°C</p>
-                    </div>
-
-                </div>
+                <button class="filter" data-filter="Rainy">
+                    Rainy
+                </button>
 
             </div>
+
+            <div id="cardGrid" class="grid"></div>
 
         </section>
 
-
-    
-        <section id="forecast" class="forecast-section">
-
-            <h2>Weather Forecast</h2>
-
-            <div class="forecast-container">
-
-                <div class="forecast-card">
-                    <h3>Today</h3>
-                    <p>☀️ Sunny</p>
-                    <strong>32°C</strong>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Tomorrow</h3>
-                    <p>⛅ Partly Cloudy</p>
-                    <strong>30°C</strong>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Saturday</h3>
-                    <p>🌧️ Light Rain</p>
-                    <strong>28°C</strong>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Sunday</h3>
-                    <p>☀️ Sunny</p>
-                    <strong>31°C</strong>
-                </div>
-
-            </div>
-
-        </section>
-
-
-     
-        <section id="about" class="about-section">
+        <section id="about" class="panel">
 
             <h2>About Weather Now</h2>
 
             <p>
-                Weather Now is a simple frontend project that displays
-                sample weather information for different cities.
-                This project is created using HTML, CSS and JavaScript.
+                Weather Now is a frontend project built using
+                HTML, CSS and JavaScript. Users can search for
+                a city and view its weather information.
             </p>
+
+            <ul class="features">
+                <li>Search weather by city name</li>
+                <li>Weather cards with different weather icons</li>
+                <li>Filter cities by weather condition</li>
+                <li>Responsive mobile navigation</li>
+            </ul>
 
         </section>
 
     </main>
 
+    <footer class="footer">
 
-  
- 
+        <p>
+            <strong>Disclaimer:</strong>
+            This is an academic frontend demonstration project.
+            It uses predefined weather data and does not provide
+            real-time weather updates.
+        </p>
 
+        <p class="muted">
+            Weather Now - Jayant Mehta, B.Tech CSE, GLA University
+        </p>
 
-    <script src="script.js"></script>
+    </footer>
+
+    <script src="scripy.js"></script>
 
 </body>
+
 </html>
